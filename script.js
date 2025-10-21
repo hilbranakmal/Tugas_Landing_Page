@@ -3,12 +3,10 @@ document.addEventListener('DOMContentLoaded', function() {
     const navMenu = document.querySelector('.navbar nav');
     const navLinks = document.querySelectorAll('.navbar nav ul li a');
 
-    // Toggle navigasi di mobile
     navToggle.addEventListener('click', function() {
         navMenu.classList.toggle('open');
     });
 
-    // Tutup navigasi saat link diklik (untuk smooth scroll)
     navLinks.forEach(link => {
         link.addEventListener('click', () => {
             if (navMenu.classList.contains('open')) {
@@ -17,7 +15,6 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 
-    // Fitur Tambahan: Efek muncul saat scroll (Opsional, untuk sentuhan modern)
     const sections = document.querySelectorAll('.content-section, .feature-section');
 
     const observerOptions = {

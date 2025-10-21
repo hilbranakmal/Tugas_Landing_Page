@@ -1,20 +1,13 @@
-/*
-    PALET WARNA:
-    #333333 - Dark Charcoal (Teks utama)
-    #AAAAAA - Medium Gray (Background section)
-    #F4F4F4 - Light Gray / Off-White (Background umum)
-    #8B4513 - Saddle Brown/Cokelat Kayu (Aksen Tradisional/CTA)
-*/
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Poppins', sans-serif; /* Ganti dengan font yang Anda suka */
+    font-family: 'Poppins', sans-serif; 
 }
 
 body {
-    background-color: #F4F4F4; /* Light Gray */
+    background-color: #F4F4F4; 
     color: #333333;
     line-height: 1.6;
 }
@@ -25,10 +18,10 @@ body {
     padding: 0 20px;
 }
 
-/* --- NAVIGASI BAR --- */
+
 .navbar {
-    background-color: #FFFFFF; /* Putih bersih */
-    border-bottom: 1px solid #E0E0E0; /* Garis abu-abu tipis */
+    background-color: #FFFFFF; 
+    border-bottom: 1px solid #E0E0E0; 
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -59,11 +52,11 @@ body {
 }
 
 .navbar nav ul li a:hover {
-    color: #8B4513; /* Aksen cokelat tradisional */
+    color: #8B4513; 
 }
 
 .nav-toggle {
-    display: none; /* Sembunyikan di desktop */
+    display: none; 
     font-size: 1.5rem;
     background: none;
     border: none;
@@ -71,10 +64,9 @@ body {
     color: #333;
 }
 
-/* --- HERO SECTION --- */
 .hero-section {
-    background-color: #AAAAAA; /* Abu-abu sedang */
-    background-image: url('placeholder-bg.jpg'); /* Ganti dengan gambar makanan tradisional yang estetik */
+    background-color: #AAAAAA; 
+    background-image: url('image/heroes.jpg');
     background-size: cover;
     background-position: center;
     height: 70vh;
@@ -85,7 +77,7 @@ body {
     position: relative;
 }
 
-/* Overlay abu-abu transparan untuk kesan modern minimalis */
+
 .hero-section::before {
     content: '';
     position: absolute;
@@ -93,7 +85,7 @@ body {
     left: 0;
     right: 0;
     bottom: 0;
-    background: rgba(51, 51, 51, 0.4); /* Dark gray overlay */
+    background: rgba(51, 51, 51, 0.4); 
 }
 
 .hero-content {
@@ -114,10 +106,10 @@ body {
     margin-bottom: 30px;
 }
 
-/* --- TOMBOL CTA (Call to Action) --- */
+
 .cta-button {
     display: inline-block;
-    background-color: #8B4513; /* Aksen Cokelat Kayu */
+    background-color: #8B4513; 
     color: #FFFFFF;
     padding: 12px 30px;
     text-decoration: none;
@@ -128,11 +120,10 @@ body {
 }
 
 .cta-button:hover {
-    background-color: #A0522D; /* Cokelat yang lebih tua saat hover */
+    background-color: #A0522D; 
     transform: translateY(-2px);
 }
 
-/* --- SECTION UMUM --- */
 .content-section {
     padding: 80px 0;
 }
@@ -145,18 +136,16 @@ body {
     color: #333333;
 }
 
-/* Garis bawah tradisional */
 .section-title::after {
     content: '';
     display: block;
     width: 60px;
     height: 4px;
-    background-color: #8B4513; /* Aksen Cokelat */
+    background-color: #8B4513; 
     margin: 10px auto 0;
     border-radius: 2px;
 }
 
-/* --- ABOUT US SECTION --- */
 .about-section {
     background-color: #FFFFFF;
 }
@@ -168,7 +157,6 @@ body {
     font-size: 1.1rem;
 }
 
-/* --- MENU SECTION --- */
 .menu-section {
     background-color: #F4F4F4;
 }
@@ -200,7 +188,7 @@ body {
     height: 200px;
     object-fit: cover;
     display: block;
-    border-bottom: 3px solid #AAAAAA; /* Garis abu-abu modern */
+    border-bottom: 3px solid #AAAAAA; 
 }
 
 .menu-item h3 {
@@ -218,14 +206,14 @@ body {
     display: block;
     width: fit-content;
     margin: 0 auto;
-    background-color: #555555; /* Abu-abu gelap */
+    background-color: #555555; 
 }
 
 .full-menu-button:hover {
     background-color: #333333;
 }
 
-/* --- LOCATION SECTION --- */
+
 .location-section {
     background-color: #FFFFFF;
 }
@@ -238,9 +226,10 @@ body {
 }
 
 .map-placeholder {
+
     flex: 1;
     min-height: 300px;
-    background-color: #E0E0E0; /* Abu-abu terang untuk peta */
+    background-color: #E0E0E0;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -249,11 +238,12 @@ body {
     border-radius: 8px;
 }
 
+
 .info-card {
     flex: 1;
     background-color: #FAFAFA;
     padding: 30px;
-    border-left: 5px solid #8B4513; /* Garis vertikal tradisional */
+    border-left: 5px solid #8B4513; 
     border-radius: 0 8px 8px 0;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
 }
@@ -272,7 +262,7 @@ body {
 }
 
 .info-card i {
-    color: #8B4513; /* Ikon warna tradisional */
+    color: #8B4513; 
     margin-right: 10px;
     min-width: 20px;
 }
@@ -285,9 +275,9 @@ body {
     padding-top: 15px;
 }
 
-/* --- KEUNGGULAN TAMBAHAN --- */
+
 .feature-section {
-    background-color: #AAAAAA; /* Nuansa abu-abu gelap */
+    background-color: #AAAAAA; 
     color: #FFFFFF;
     padding: 60px 0;
 }
@@ -297,7 +287,7 @@ body {
 }
 
 .feature-section .section-title::after {
-    background-color: #FFFFFF; /* Garis putih */
+    background-color: #FFFFFF;
 }
 
 .feature-grid {
@@ -313,7 +303,7 @@ body {
 
 .feature-item i {
     font-size: 3rem;
-    color: #8B4513; /* Aksen cokelat */
+    color: #8B4513; 
     margin-bottom: 15px;
 }
 
@@ -325,9 +315,9 @@ body {
     color: #E0E0E0;
 }
 
-/* --- FOOTER --- */
+
 footer {
-    background-color: #333333; /* Dark Charcoal */
+    background-color: #333333;
     color: #E0E0E0;
     padding: 30px 0;
     text-align: center;
@@ -351,7 +341,7 @@ footer .container {
 }
 
 .social-links a:hover {
-    color: #8B4513; /* Aksen tradisional saat hover */
+    color: #8B4513; 
 }
 
 .footer-note {
@@ -360,7 +350,7 @@ footer .container {
     margin-top: 10px;
 }
 
-/* --- RESPONSIVENESS (Mobile) --- */
+
 @media (max-width: 768px) {
     .navbar {
         padding: 15px 20px;
